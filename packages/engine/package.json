@@ -1,0 +1,16 @@
+{
+  "name": "@node-core/engine",
+  "version": "0.1.0",
+  "description": "Graph execution engine with topological sort and subflow support",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@node-core/schema": "workspace:*",
+    "@node-core/registry": "workspace:*"
+  }
+}

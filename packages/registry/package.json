@@ -1,0 +1,15 @@
+{
+  "name": "@node-core/registry",
+  "version": "0.1.0",
+  "description": "Node type registry, executor registry, and built-in nodes",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@node-core/schema": "workspace:*"
+  }
+}
